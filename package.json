@@ -1,0 +1,11 @@
+{
+  "name": "xbox-llm-queue",
+  "version": "1.0.0",
+  "description": "A job queue and MCP server that hands bulk work to a small language model running on an Xbox",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "bin": { "xbox-llm-queue": "server.mjs", "xbox-llm-worker": "worker.mjs" },
+  "scripts": { "test": "node --test", "worker": "node worker.mjs" }
+}

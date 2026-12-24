@@ -1,0 +1,9 @@
+{
+  "xbox": "THE CONSOLE'S IP ADDRESS",
+  "apiPort": 8080,
+  "apiKey": "",
+  "portalPort": 11443,
+  "packageName": "Pithos.Server",
+  "contextTokens": 16384,
+  "autoRelaunch": true
+}
